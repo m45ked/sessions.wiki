@@ -1,0 +1,1 @@
+# Niby nic, a cieszy... czyli projekt-wrapper SQLite C++
